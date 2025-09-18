@@ -72,3 +72,12 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# Logs
+*.log
+idea.log
+
+# Release builds (will be in releases/ folder)
+*.apk
+*.aab
+*.ipa
