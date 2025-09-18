@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NetScanner.ipa</key>
+	<array>
+		<dict>
+			<key>architectures</key>
+			<array>
+				<string>arm64</string>
+			</array>
+			<key>buildNumber</key>
+			<string>1</string>
+			<key>certificate</key>
+			<dict>
+				<key>SHA1</key>
+				<string>D9A60DA889577C0B10BDBA3D24B571098D41ECC6</string>
+				<key>dateExpires</key>
+				<string>16.09.2026</string>
+				<key>type</key>
+				<string>Apple Development</string>
+			</dict>
+			<key>embeddedBinaries</key>
+			<array>
+				<dict>
+					<key>architectures</key>
+					<array>
+						<string>arm64</string>
+					</array>
+					<key>buildNumber</key>
+					<string>0.12.0</string>
+					<key>certificate</key>
+					<dict>
+						<key>SHA1</key>
+						<string>D9A60DA889577C0B10BDBA3D24B571098D41ECC6</string>
+						<key>dateExpires</key>
+						<string>16.09.2026</string>
+						<key>type</key>
+						<string>Apple Development</string>
+					</dict>
+					<key>name</key>
+					<string>hermes.framework</string>
+					<key>team</key>
+					<dict>
+						<key>id</key>
+						<string>8KU9LPRN9V</string>
+						<key>name</key>
+						<string>Резанов Никита</string>
+					</dict>
+					<key>versionNumber</key>
+					<string>0.12.0</string>
+				</dict>
+			</array>
+			<key>entitlements</key>
+			<dict>
+				<key>application-identifier</key>
+				<string>8KU9LPRN9V.org.rezanov.NetScanner</string>
+				<key>com.apple.developer.team-identifier</key>
+				<string>8KU9LPRN9V</string>
+				<key>get-task-allow</key>
+				<true/>
+			</dict>
+			<key>name</key>
+			<string>NetScanner.app</string>
+			<key>profile</key>
+			<dict>
+				<key>UUID</key>
+				<string>9accb39f-19e8-4bf3-b48c-c0f1145f146a</string>
+				<key>dateExpires</key>
+				<string>24.09.2025</string>
+				<key>name</key>
+				<string>iOS Team Provisioning Profile: org.rezanov.NetScanner</string>
+			</dict>
+			<key>team</key>
+			<dict>
+				<key>id</key>
+				<string>8KU9LPRN9V</string>
+				<key>name</key>
+				<string>Резанов Никита</string>
+			</dict>
+			<key>versionNumber</key>
+			<string>1.0</string>
+		</dict>
+	</array>
+</dict>
+</plist>
